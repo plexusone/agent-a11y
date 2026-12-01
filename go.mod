@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/grokify/oscompat v0.11.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/plexusone/multi-agent-spec/sdk/go v0.8.0
 	github.com/plexusone/omnillm v0.17.1
 	github.com/plexusone/openacr-go v0.1.0
