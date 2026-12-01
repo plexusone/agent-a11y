@@ -79,8 +79,8 @@ github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aN
 github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
 github.com/grokify/mogo v0.75.0 h1:YVOGu49NWvltMfG9wh3aarRD6CTF7y0llEFU+HU9drc=
 github.com/grokify/mogo v0.75.0/go.mod h1:FLksmFRywriEucyYLAGyub7C0po49Yc/nHc9q9gX67w=
-github.com/grokify/oscompat v0.11.0 h1:gt2g6VoUj2TTITuvFF7f70HvKuw8ov3na90ZrigE8I0=
-github.com/grokify/oscompat v0.11.0/go.mod h1:Ekex/WzHaA39LNt5xbeQRASo74NEXAIqBlqdvNF2oUM=
+github.com/grokify/oscompat v0.14.0 h1:ca6TJTPn7xTRlBE+OXsAY+aoaDitP7cpp4jm23TaGf8=
+github.com/grokify/oscompat v0.14.0/go.mod h1:Ekex/WzHaA39LNt5xbeQRASo74NEXAIqBlqdvNF2oUM=
 github.com/grokify/sogo v0.16.0 h1:vRpfpJ2aI3iRHIkf9uBAJzmBExqxop1eYO6ttoBfoT4=
 github.com/grokify/sogo v0.16.0/go.mod h1:pUjZDDpUoxb4d2hJDTfIDirFldUVuDIgmGJLo/C4vPg=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=
